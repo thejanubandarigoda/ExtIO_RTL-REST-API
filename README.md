@@ -19,6 +19,7 @@ The ExtIO dll is a static build - including librtlsdr. Other DLLs or dependencie
 ### Additional features with v2023 and later releases
 
 * enhanced features for R860 or R820T/2 and also R828D tuners:
+* http://localhost:8080/api/status
   - Narrow tuner bandwidths - downto ~ 300 kHz - improving dynamic and 'sensivity' by removing unnecessary signals
   - Band Center configuration to get rid of the received DC from the 'signal of interest'
   - Tune USB band: mirroring the spectrum - switches the band corner, where the steeper low pass filter is applied
